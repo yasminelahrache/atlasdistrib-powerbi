@@ -42,9 +42,8 @@ Ce projet Power BI analyse la performance commerciale, la rentabilité des produ
 ## Limite méthodologique
 
 - L'application du coût unitaire standard du catalogue 2025 aux ventes de 2024 constitue une simplification qui **sous-estime la marge de 2024**.
-```[cite: 11, 12, 25, 26, 27, 28, 29]
 
-Ghir copi had l-bloc, bddel les points li bin 9wass b-l-ar9am o s-smayat li ghat-9ra mn dashboard dyalk, o dir commit f `README.md`. Mli tkon wajd l-fichier dyal **Android Apps Dashboard**, sifto o n-bdawh!
+
 ## Organisation du dépôt
 * `AtlasDistrib_<NomPrenom>.pbix` : rapport Power BI interactif complet.
 * `captures/` : captures d'écran des différentes pages du rapport.
